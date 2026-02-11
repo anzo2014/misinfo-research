@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+collected_posts.csv
+analysis_results.csv
+*.env
